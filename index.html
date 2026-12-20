@@ -2,69 +2,7 @@
 <html>
     <head>
         <title>Clever</title>
-        <style>
-
-@keyframes marquee {
-        0%   {transform: translateX(100%); }
-        100% {transform: translateX(-10%); }
-        
-}
-
-@keyframes spinX {
-        0%   {transform: rotateX(0deg)}
-        100% {transform: rotateX(360deg)}
-}
-
-.marquee-container {
-        white-space: nowrap;
-        overflow: hidden;
-        position: relative;
-        animation: marquee 10s linear infinite;
-}
-
-.marquee-content {
-        display: inline-block;
-}
-
-.bottom {
-        position: fixed;
-        bottom: 0px;
-        background-color: red;
-        width: 100%;
-        text-align: left;
-}
-
-.spin {
-    animation: spinX 5s linear infinite;
-}
-
-body {
-    background-color: black;
-    color: white;
-    margin: auto;
-    text-align: left;
-    font-family: "Exo 2", sans-serif;
-}
-
-h1:hover {
-    animation: spinX 0.5s infinite;
-}
-
-a {
-        color: lightblue;
-}
-
-.chatroom {
-    position: fixed !important;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    height: 100% - 100;
-    width: 30%;
-    text-align: right !important;
-}
-
-        </style>
+        <link rel="stylesheet" href="./style.css">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2">
     </head>
     <body>
